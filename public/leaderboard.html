@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leaderboard - Neox</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/leaderboard.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="/" class="logo">Neox</a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/#about">About</a></li>
+          <li><a href="/#game">Game</a></li>
+          <li><a href="/leaderboard" class="nav--active">Leaderboard</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <span class="theme-toggle__icon">&#9790;</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section lb-page">
+      <div class="container">
+        <div class="lb-header">
+          <h1 class="lb-title">Leaderboard</h1>
+          <p class="lb-subtitle">Top 100 players ranked by highest score</p>
+        </div>
+
+        <div class="lb-controls">
+          <span class="lb-timestamp" id="lbTimestamp">Loading...</span>
+          <button class="btn btn--secondary lb-refresh" id="lbRefresh">Refresh</button>
+        </div>
+
+        <div class="lb-table-wrap">
+          <div class="lb-loading" id="lbLoading">
+            <div class="lb-spinner"></div>
+            <p>Loading scores...</p>
+          </div>
+
+          <div class="lb-error" id="lbError">
+            <p>Could not load leaderboard. <button class="btn btn--secondary lb-retry-btn" id="lbRetry">Try again</button></p>
+          </div>
+
+          <div id="lbBody" class="lb-body"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 Neox. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/leaderboard.js"></script>
+</body>
+</html>

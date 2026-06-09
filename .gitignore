@@ -1,0 +1,25 @@
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+.env
+.env.local
+.env.*.local
+
+logs/
+*.log
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ngrok local binary (downloaded by npm)
+ngrok*
+!public.js
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace

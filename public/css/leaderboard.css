@@ -1,0 +1,248 @@
+.lb-page {
+  padding-top: 7rem;
+  min-height: 80vh;
+}
+
+.lb-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.lb-title {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: #1a1a2e;
+}
+
+.lb-subtitle {
+  color: #6b7280;
+  margin-top: 0.5rem;
+  font-size: 1.05rem;
+}
+
+.lb-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 800px;
+  margin: 0 auto 1.5rem;
+}
+
+.lb-timestamp {
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+.lb-refresh {
+  padding: 0.5rem 1.25rem;
+  font-size: 0.9rem;
+}
+
+.lb-refresh:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.lb-table-wrap {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+  padding: 1.5rem;
+  min-height: 200px;
+}
+
+.lb-loading,
+.lb-error {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.lb-loading--visible,
+.lb-error--visible {
+  display: flex;
+}
+
+.lb-loading p,
+.lb-error p {
+  color: #6b7280;
+  font-size: 0.95rem;
+  margin-top: 0.75rem;
+}
+
+.lb-error p {
+  color: #dc2626;
+}
+
+.lb-retry-btn {
+  margin-top: 1rem;
+  padding: 0.5rem 1.25rem;
+  font-size: 0.9rem;
+}
+
+.lb-spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid #e5e7eb;
+  border-top-color: #2563eb;
+  border-radius: 50%;
+  animation: lbSpin 0.8s linear infinite;
+}
+
+@keyframes lbSpin {
+  to { transform: rotate(360deg); }
+}
+
+.lb-body--empty {
+  text-align: center;
+  color: #9ca3af;
+  padding: 2rem 0;
+  font-size: 0.95rem;
+}
+
+.lb-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.lb-table th {
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.lb-table td {
+  padding: 0.7rem 0.75rem;
+  font-size: 0.9rem;
+  color: #4a4a6a;
+  border-bottom: 1px solid #f9fafb;
+}
+
+.lb-table tr:last-child td {
+  border-bottom: none;
+}
+
+.lb-table .lb-rank {
+  font-weight: 700;
+  color: #2563eb;
+  width: 3rem;
+}
+
+.lb-table .lb-rank--gold { color: #d97706; }
+.lb-table .lb-rank--silver { color: #6b7280; }
+.lb-table .lb-rank--bronze { color: #92400e; }
+
+.lb-table .lb-highlight td {
+  color: #1a1a2e;
+  font-weight: 600;
+  background: #f0f4ff;
+}
+
+.lb-table .lb-score {
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.lb-table .lb-date {
+  color: #9ca3af;
+  font-size: 0.85rem;
+}
+
+.lb-table th:nth-child(2),
+.lb-table td:nth-child(2) {
+  text-align: center;
+}
+
+[data-theme="dark"] .lb-title {
+  color: #f1f5f9;
+}
+
+[data-theme="dark"] .lb-subtitle {
+  color: #94a3b8;
+}
+
+[data-theme="dark"] .lb-timestamp {
+  color: #64748b;
+}
+
+[data-theme="dark"] .lb-table-wrap {
+  background: #1e293b;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+}
+
+[data-theme="dark"] .lb-table th {
+  color: #64748b;
+  border-bottom-color: rgba(255, 255, 255, 0.06);
+}
+
+[data-theme="dark"] .lb-table td {
+  color: #94a3b8;
+  border-bottom-color: rgba(255, 255, 255, 0.04);
+}
+
+[data-theme="dark"] .lb-table .lb-rank {
+  color: #60a5fa;
+}
+
+[data-theme="dark"] .lb-table .lb-rank--gold { color: #fbbf24; }
+[data-theme="dark"] .lb-table .lb-rank--silver { color: #94a3b8; }
+[data-theme="dark"] .lb-table .lb-rank--bronze { color: #d97706; }
+
+[data-theme="dark"] .lb-table .lb-score {
+  color: #e2e8f0;
+}
+
+[data-theme="dark"] .lb-table .lb-date {
+  color: #64748b;
+}
+
+[data-theme="dark"] .lb-table .lb-highlight td {
+  color: #e2e8f0;
+  background: rgba(37, 99, 235, 0.15);
+}
+
+[data-theme="dark"] .lb-body--empty {
+  color: #64748b;
+}
+
+[data-theme="dark"] .lb-loading p {
+  color: #94a3b8;
+}
+
+[data-theme="dark"] .lb-spinner {
+  border-color: #334155;
+  border-top-color: #60a5fa;
+}
+
+@media (max-width: 600px) {
+  .lb-controls {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .lb-table-wrap {
+    padding: 1rem;
+  }
+
+  .lb-table th,
+  .lb-table td {
+    padding: 0.5rem 0.4rem;
+    font-size: 0.8rem;
+  }
+
+  .lb-table .lb-rank {
+    width: 2rem;
+  }
+}

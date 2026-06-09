@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neox</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="/" class="logo">Neox</a>
+      <nav class="nav" id="nav">
+        <ul class="nav__list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#game">Game</a></li>
+          <li><a href="/leaderboard">Leaderboard</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <span class="theme-toggle__icon">&#9790;</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero__content">
+        <h1>Build Something Great</h1>
+        <p>A clean, modern foundation for your next project. Responsive, accessible, and ready to go.</p>
+        <a href="#features" class="btn btn--primary">Get Started</a>
+      </div>
+    </section>
+
+    <section class="section features" id="features">
+      <div class="container">
+        <h2 class="section__title">Why This Works</h2>
+        <div class="features__grid">
+          <article class="card">
+            <h3>Clean Design</h3>
+            <p>Minimal aesthetics with plenty of whitespace let your content breathe.</p>
+          </article>
+          <article class="card">
+            <h3>Fully Responsive</h3>
+            <p>Looks great on every screen size, from mobile phones to wide desktops.</p>
+          </article>
+          <article class="card">
+            <h3>Built to Last</h3>
+            <p>Semantic HTML, vanilla CSS, and lightweight JS keep things fast and maintainable.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <h2 class="section__title">About</h2>
+        <p class="about__text">This site is built with HTML, CSS, and JavaScript, served by a Node.js Express server. Every detail—from the rounded corners to the soft shadows—is crafted for a professional, polished feel.</p>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h2 class="section__title">Get in Touch</h2>
+        <p>Have a question or want to collaborate? Reach out anytime.</p>
+        <a href="mailto:hello@example.com" class="btn btn--secondary">hello@example.com</a>
+      </div>
+    </section>
+
+    <section class="section game-section" id="game">
+    <div class="container">
+      <h2 class="section__title">QuickTap</h2>
+      <div class="game-wrapper">
+        <div class="game-ui">
+          <div class="game-ui__item">Score: <span id="score">0</span></div>
+          <div class="game-ui__item">High Score: <span id="highScore">0</span></div>
+          <div class="game-ui__item">Lives: <span id="lives">3</span></div>
+        </div>
+        <div class="game-area" id="gameArea">
+          <div class="game-overlay" id="gameOverlay">
+            <div class="game-overlay__content">
+              <h3 id="overlayTitle">QuickTap</h3>
+              <p id="overlaySub">Click the targets as fast as you can!</p>
+              <div class="game-overlay__field" id="usernameField">
+                <input type="text" id="usernameInput" class="game-input" placeholder="Enter username" maxlength="50" autocomplete="off">
+              </div>
+              <div id="finalScore" class="game-overlay__score" style="display:none;">
+                Final Score: <span id="finalScoreVal">0</span>
+              </div>
+              <button class="btn btn--primary" id="gameStartBtn">Start Game</button>
+              <button class="btn btn--secondary" id="gameRestartBtn" style="display:none;">Play Again</button>
+              <p id="submitStatus" class="game-overlay__status" style="display:none;"></p>
+            </div>
+          </div>
+        </div>
+        <div class="leaderboard" id="leaderboard">
+          <h3 class="leaderboard__title">Leaderboard</h3>
+          <div id="leaderboardBody" class="leaderboard__body">
+            <p class="leaderboard__empty">No scores yet.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; 2026 Neox. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
